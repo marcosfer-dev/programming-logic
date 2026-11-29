@@ -2,11 +2,11 @@ package iteration_statements;
 
 public class While {
     public static void main(String[] args) {
-        int contador = 0;
+        int counter  = 0;
 
-        while (contador <= 5) {
-            System.out.println(contador);
-            contador++;
+        while (counter  <= 5) {
+            System.out.println(counter );
+            counter ++;
         }
     }
 }
